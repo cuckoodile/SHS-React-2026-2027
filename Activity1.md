@@ -1,6 +1,6 @@
-# 12/02/26
+# 12/14/26 (Monday)
 
-Create a Blog System using our backend URL ``. All users must be able to post, view, update, and delete their own Blogs, other users can only view other people's Blogs.
+Create a Blog System using our backend URL `https://lqh1wsct-8000.asse.devtunnels.ms/`. All users must be able to post, view, update, and delete their own Blogs, other users can only view other people's Blogs.
 
 In order for any users to access any page other than the `Auth`, they must be logged in first or else, they will be redirected to login page.
 
